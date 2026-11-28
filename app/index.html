@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nest Egg — a household budget site: track income and spending, set category limits, save toward goals, and plan each month with the 50/30/20 rule.">
+  <title>Nest Egg — Household Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to the budget</a>
+  <div class="shell">
+    <header class="sidebar">
+      <a class="brand" href="#/dashboard">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span><span class="brand-name">Nest Egg</span><br>
+        <span class="brand-tag">Household budget, made simple</span></span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#/dashboard">Dashboard</a>
+        <a href="#/transactions">Transactions</a>
+        <a href="#/categories">Categories</a>
+        <a href="#/goals">Savings goals</a>
+        <a href="#/planner">Monthly planner</a>
+        <a href="#/guide">Budget guide</a>
+      </nav>
+      <div>
+        <label for="month-select" style="font-size:0.85rem;font-weight:700;color:#bcd2c5">Month</label>
+        <select id="month-select" aria-label="Choose a month"></select>
+      </div>
+      <p class="sidebar-note">Your entries are saved only in this browser, on this
+      device. Nothing you type is sent anywhere.</p>
+    </header>
+
+    <main class="main">
+      <div class="wrap">
+        <p class="example-banner" id="example-banner"><strong>Example data:</strong>
+        this site opens with the fictional Rivera household's November 2026 budget,
+        so you can see it working. Add your own entries on the Transactions page —
+        or reset any time from the Budget guide.</p>
+        <div id="view"></div>
+        <footer class="footer">
+          <nav aria-label="Footer">
+            <a href="#/dashboard">Dashboard</a>
+            <a href="#/transactions">Transactions</a>
+            <a href="#/categories">Categories</a>
+            <a href="#/goals">Savings goals</a>
+            <a href="#/planner">Monthly planner</a>
+            <a href="#/guide">Budget guide</a>
+          </nav>
+          <p>Nest Egg is an original household budget site. All figures shown are
+          fictional example data for a made-up household, free for anyone to replace
+          with their own. Built for make.fun's household budget bounty.</p>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
